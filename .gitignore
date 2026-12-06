@@ -19,3 +19,17 @@ cmake-build-*/
 
 # Arquivos de sistema
 .DS_Store
+
+# Build files
+build/
+cmake-build-*/
+
+# Clangd cache
+.cache/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+cmake_install.cmake
+Makefile

@@ -1,4 +1,3 @@
-#include <math.h>
 #include <stdio.h>
 //funções em C são criadas fora do main e só são executadas quando "chamadas"
 void MyFunction() {
