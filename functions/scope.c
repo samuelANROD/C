@@ -15,6 +15,6 @@ void Myfunc2(void) {
 int main(void) {
     Myfunc();
     Myfunc2();
-
+    	
     return 0;
 }
