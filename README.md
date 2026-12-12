@@ -116,7 +116,7 @@ Execute:
 - **Linguagem:** C
 - **Compilador:** GCC
 - **Sistema:** Linux (NixOS)
-- **IDE:** VScodium
+- **IDE:** VScodium and Vim
 
 ---
 
