@@ -9,7 +9,7 @@ add_executable(Hello_World Hello_World/main.c)
 # SINTAX AND BASIC
 
 add_executable(arithmetic sintax_and_basic/arithmetic.c)
-add_executable(exemples sintax_and_basic/exemples.c)
+add_executable(input sintax_and_basic/input.c)
 add_executable(variables sintax_and_basic/variables.c)
 add_executable(constants sintax_and_basic/constants.c)
 add_executable(conversion sintax_and_basic/conversion.c)
@@ -20,13 +20,10 @@ add_executable(operators sintax_and_basic/operators.c)
 add_executable(if_else control_flow/if_else.c)
 add_executable(booleanos control_flow/booleanos.c)
 add_executable(switch control_flow/switch.c)
-
-# LOOPS
-
-add_executable(while loops/while.c)
-add_executable(for loops/for.c)
-add_executable(do_while loops/do_while.c)
-add_executable(break_continue loops/break_continue.c)
+add_executable(while control_flow/while.c)
+add_executable(for control_flow/for.c)
+add_executable(do_while control_flow/do_while.c)
+add_executable(break_continue control_flow/break_continue.c)
 
 # ARRAY 
 
